@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Term fees remaining — UGX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">Frontend Web Foundations · Project C</p>
+      <h1>How much school fees is still due?</h1>
+      <p>
+        Enter the term bill and what you have already paid. The page subtracts
+        an optional bursary. Nothing is sent to a server.
+      </p>
+    </header>
+
+    <main>
+      <p class="formula">
+        Formula: remaining = term fees − amount paid − bursary. If remaining is
+        below zero, we show UGX 0 (you are not owed a refund here).
+      </p>
+
+      <form id="fees-form" novalidate>
+        <div class="field">
+          <label for="term-fees">Term fees (UGX)</label>
+          <input
+            id="term-fees"
+            name="termFees"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            step="1"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="amount-paid">Amount already paid (UGX)</label>
+          <input
+            id="amount-paid"
+            name="amountPaid"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            step="1"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="bursary">Bursary or discount (UGX)</label>
+          <input
+            id="bursary"
+            name="bursary"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            step="1"
+            value="0"
+          />
+        </div>
+        <button type="submit">Calculate remaining</button>
+      </form>
+
+      <p id="error" class="error" hidden></p>
+      <p id="result" class="result" hidden></p>
+    </main>
+
+    <footer>
+      <p>Sample tool · 2026 · figures you type are not stored.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

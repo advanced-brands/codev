@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stall inventory — Jajja’s Rolex</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">Frontend Web Foundations · Capstone</p>
+      <h1>Stall inventory</h1>
+      <p>
+        Stock on the board at Jajja’s Rolex. Add what is in the kiosk, remove
+        what sold out. Totals update from the list in memory — not from counting
+        the rows by hand.
+      </p>
+    </header>
+
+    <main>
+      <p id="summary" class="summary"></p>
+
+      <form id="add-form">
+        <div class="field">
+          <label for="item-name">Item name</label>
+          <input id="item-name" name="name" type="text" autocomplete="off" required />
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="quantity">Quantity</label>
+            <input
+              id="quantity"
+              name="quantity"
+              type="number"
+              inputmode="numeric"
+              min="1"
+              step="1"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="unit-price">Unit price (UGX), optional</label>
+            <input
+              id="unit-price"
+              name="unitPrice"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              step="1"
+            />
+          </div>
+        </div>
+        <button type="submit">Add item</button>
+      </form>
+
+      <p id="form-error" class="error" hidden></p>
+
+      <h2>On the stall</h2>
+      <p id="empty" class="empty">No items yet. Add what is on the stall today.</p>
+      <ul id="item-list" class="item-list"></ul>
+    </main>
+
+    <footer>
+      <p>Capstone demo · 2026 · this list is saved in this browser only.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

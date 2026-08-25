@@ -1,0 +1,163 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #1c1917;
+  background: #f4efe6;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  width: min(40rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+header {
+  padding: 2rem 0 0;
+}
+
+.eyebrow {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #57534e;
+}
+
+.meta {
+  margin: 0.25rem 0 0;
+  font-family: system-ui, sans-serif;
+  color: #44403c;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.75rem 0 0.5rem;
+}
+
+.portrait {
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #2c1810;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+  font-family: system-ui, sans-serif;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.goal {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+section {
+  padding: 0.5rem 0 1.25rem;
+}
+
+section p {
+  margin: 0 0 1rem;
+}
+
+section p:last-child {
+  margin-bottom: 0;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+li + li {
+  margin-top: 0.4rem;
+}
+
+.split {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.links {
+  list-style: none;
+  padding-left: 0;
+}
+
+.links a {
+  color: #14532d;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  color: #052e16;
+}
+
+a:focus-visible {
+  outline: 2px solid #14532d;
+  outline-offset: 3px;
+}
+
+footer {
+  padding: 1.5rem 0 2.5rem;
+  border-top: 1px solid #d6d3d1;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  color: #57534e;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer p + p {
+  margin-top: 0.25rem;
+}
+
+@media (min-width: 720px) {
+  .intro {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.75rem;
+    padding-top: 2.5rem;
+  }
+
+  .split {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .split > div {
+    flex: 1;
+  }
+
+  h1 {
+    font-size: 2.35rem;
+  }
+}
